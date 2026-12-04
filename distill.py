@@ -28,7 +28,7 @@ parser.add_argument("--epoch_gnn", type=int, default=2000)
 parser.add_argument("--nlayers", type=float, default=2)
 parser.add_argument("--hidden_dim", type=int, default=256)
 
-args = parser.parse_args([])
+args = parser.parse_args()
 
 section=f"{args.dataset}-{str(args.reduction_rate)}"
 
